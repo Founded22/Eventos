@@ -8,13 +8,13 @@
     <style>
         body { 
             font-family: 'Montserrat', sans-serif; 
-            background-color: #0a0a0a; /* Fondo ultra oscuro */
+            background-color: #0a0a0a; 
             color: #ffffff; 
             margin: 0; 
             overflow-x: hidden;
         }
         
-        /* Menú de Navegación Transparente */
+        
         nav {
             position: fixed;
             top: 0;
@@ -28,7 +28,7 @@
             box-sizing: border-box;
         }
         .logo { font-size: 1.8em; font-weight: 900; color: #fff; text-decoration: none; letter-spacing: 2px; }
-        .logo span { color: #e50914; /* Rojo estilo ticket */ }
+        .logo span { color: #e50914;  }
         .nav-links a {
             color: white;
             text-decoration: none;
@@ -40,22 +40,22 @@
         }
         .nav-links a:hover { color: #e50914; }
 
-        /* Banner Principal (Hero) */
+       
         .hero {
-            height: 100vh;
-            /* Usamos una imagen de concierto de Unsplash de fondo */
-            background: linear-gradient(to top, #0a0a0a 0%, rgba(0,0,0,0.4) 100%), url('https://images.unsplash.com/photo-1540039155732-d68f7607a602?q=80&w=2000&auto=format&fit=crop') center/cover;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 0 20px;
-        }
+    height: 100vh;
+   
+    background: linear-gradient(to top, #0a0a0a 0%, rgba(0,0,0,0.4) 100%), url('{{ asset("images/festivales/BannerPrincipal.avif") }}') center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
         .hero h1 { font-size: 4.5rem; font-weight: 900; margin-bottom: 10px; text-transform: uppercase; letter-spacing: -2px; text-shadow: 2px 4px 10px rgba(0,0,0,0.5); }
         .hero p { font-size: 1.5rem; font-weight: 400; color: #d2dae2; margin-bottom: 40px; }
 
-        /* Contenedor de Categorías */
+        
         .categories-section { padding: 80px 5vw; }
         .section-title { font-size: 2.5rem; font-weight: 900; margin-bottom: 40px; text-transform: uppercase; border-left: 5px solid #e50914; padding-left: 15px; }
         
@@ -81,7 +81,7 @@
         }
         .category-card:hover {
             transform: translateY(-15px);
-            box-shadow: 0 20px 40px rgba(229, 9, 20, 0.4); /* Resplandor rojo */
+            box-shadow: 0 20px 40px rgba(229, 9, 20, 0.4); 
         }
         
         /* Capa oscura sobre las imágenes */
@@ -98,9 +98,9 @@
         .category-card:hover span { opacity: 1; transform: translateY(0); }
 
         /* Fondos específicos */
-        .bg-festivales { background: url('https://images.unsplash.com/photo-1459749411175-04bf5292ceea?q=80&w=1000&auto=format&fit=crop') center/cover; }
-        .bg-giras { background: url('https://images.unsplash.com/photo-1545128485-c400e7702796?q=80&w=1000&auto=format&fit=crop') center/cover; }
-        .bg-locales { background: url('https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?q=80&w=1000&auto=format&fit=crop') center/cover; }
+        .bg-festivales { background: url('{{ asset("images/festivales/FestivalFondo.avif") }}') center/cover; }
+        .bg-giras { background: url('{{ asset("images/festivales/GiraFondo.avif") }}') center/cover; }
+        .bg-locales { background: url('{{ asset("images/festivales/LocalFondo.avif") }}') center/cover; }
     </style>
 </head>
 <body>
